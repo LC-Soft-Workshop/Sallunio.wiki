@@ -1,1 +1,3 @@
-Welcome to the Tableo wiki!
+# Accueil
+
+[Ouvrir le guide de Tableo](https://github.com/freakbn777/Tableo/wiki/Home).

@@ -1,0 +1,17 @@
+**Tableo — Guide 1.1.0**
+
+- [Accueil](https://github.com/freakbn777/Tableo/wiki/Home)
+- [Démarrage rapide](https://github.com/freakbn777/Tableo/wiki/Demarrage-rapide)
+- [Installation et mises à jour](https://github.com/freakbn777/Tableo/wiki/Installation-et-mises-a-jour)
+- [Événements et salles](https://github.com/freakbn777/Tableo/wiki/Evenements-et-salles)
+- [Mobilier et jonctions](https://github.com/freakbn777/Tableo/wiki/Mobilier-et-jonctions)
+- [Plan, zones et outils](https://github.com/freakbn777/Tableo/wiki/Plan-zones-et-outils)
+- [Disposition automatique](https://github.com/freakbn777/Tableo/wiki/Disposition-automatique)
+- [Parcours des exposants](https://github.com/freakbn777/Tableo/wiki/Parcours-des-exposants)
+- [Réservations et attributions](https://github.com/freakbn777/Tableo/wiki/Reservations-et-attributions)
+- [Proximité et accès PMR](https://github.com/freakbn777/Tableo/wiki/Proximite-et-acces-PMR)
+- [Confort de l’événement](https://github.com/freakbn777/Tableo/wiki/Confort-de-evenement)
+- [Exports PDF et CSV](https://github.com/freakbn777/Tableo/wiki/Exports-PDF-et-CSV)
+- [Sauvegarde et restauration](https://github.com/freakbn777/Tableo/wiki/Sauvegarde-et-restauration)
+- [Contrôles et dépannage](https://github.com/freakbn777/Tableo/wiki/Controles-et-depannage)
+- [Questions et retours](https://github.com/freakbn777/Tableo/wiki/FAQ-et-retours)

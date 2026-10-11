@@ -1,0 +1,1 @@
+**Tableo 1.1.0** · [Accueil du wiki](https://github.com/freakbn777/Tableo/wiki/) · [Téléchargement](https://github.com/freakbn777/Tableo/releases/latest/download/Tableo-Windows.zip) · [Changelog français](https://github.com/freakbn777/Tableo/blob/main/CHANGELOG.md) · [Retours](https://github.com/freakbn777/Tableo/issues)
