@@ -36,7 +36,7 @@ Exemple : le général vaut 10 cm, le modèle 2 cm et une table 60 cm. Cette tab
 4. Choisissez le premier bord, le second ou les deux. Ces bords suivent la rotation de la table.
 5. Activez **Appliquer l’écart aux jonctions existantes maintenant**, puis enregistrez.
 
-La table éditée reste en place ; les voisines peuvent être décalées localement. Il n’est pas nécessaire de redisposer toute la salle. Si une pièce fixée, un mur ou un obstacle empêche le déplacement, l’ouverture est refusée sans appliquer seulement une partie des déplacements. L’opération peut être annulée.
+La table éditée reste en place ; les voisines de la même rangée peuvent être décalées localement. Les branches perpendiculaires restent en place. Il n’est pas nécessaire de redisposer toute la salle. Si une pièce fixée, un mur ou un obstacle empêche le déplacement, l’ouverture est refusée sans appliquer seulement une partie des déplacements. L’opération peut être annulée.
 
 Sur une même jonction, si les deux tables demandent des écarts différents, la valeur la plus grande est retenue **une seule fois**. Cet écart est distinct de la largeur des allées et de l’espace réservé aux assises.
 

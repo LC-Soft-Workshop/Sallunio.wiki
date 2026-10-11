@@ -1,6 +1,6 @@
 # Bienvenue dans le wiki de Tableo
 
-**Tableo permet de préparer un événement : organiser la salle, placer le mobilier, gérer les réservations et produire les documents pour l’accueil et le service.** Cette documentation décrit la version **1.1.0**, en français, pour Windows.
+**Tableo permet de préparer un événement : organiser la salle, placer le mobilier, gérer les réservations et produire les documents pour l’accueil et le service.** Cette documentation décrit la version **1.1.1**, en français, pour Windows.
 
 L’application fonctionne localement, sans compte. Les événements sont enregistrés sur votre ordinateur.
 
@@ -31,4 +31,4 @@ L’application fonctionne localement, sans compte. Les événements sont enregi
 
 ## Ce qui est envisagé pour la suite
 
-Android, la sauvegarde en ligne, le travail collaboratif et les rôles sont envisagés pour une version 2. Ils ne font pas partie de la version 1.1.0. Le périmètre reste à définir selon les retours des organisateurs. Les services en ligne pourraient nécessiter une option payante ; l’objectif est de conserver autant que possible une utilisation locale gratuite.
+Android, la sauvegarde en ligne, le travail collaboratif et les rôles sont envisagés pour une version 2. Ils ne font pas partie de la version 1.1.1. Le périmètre reste à définir selon les retours des organisateurs. Les services en ligne pourraient nécessiter une option payante ; l’objectif est de conserver autant que possible une utilisation locale gratuite.

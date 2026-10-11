@@ -16,7 +16,7 @@ Un trait bleu ne constitue pas à lui seul une fermeture. Le mode fermé vérifi
 1. Placez les entrées, sorties et zones réservées.
 2. Ouvrez **Disposer tables** et choisissez le mode parcours.
 3. Réglez l’orientation : automatique, horizontale ou verticale selon les options proposées.
-4. Vérifiez la réserve pour les exposants dos à dos dans **Confort**.
+4. Réglez la réserve pour les exposants dos à dos dans **Confort**. La disposition reprend cette valeur en lecture seule.
 5. Choisissez la fermeture des rangées : table entre les deux rangées ou à l’extérieur, selon les dimensions et la place nécessaire.
 6. Choisissez les murs où un appui est autorisé.
 7. Dans l’aperçu du plan, sélectionnez les zones que les visiteurs doivent rejoindre.
@@ -38,9 +38,11 @@ Une zone servant d’allée peut être déclarée traversable pour les visiteurs
 
 Avec une seule entrée et aucune sortie, le calcul recherche un retour à cette entrée. Avec entrée et sortie, il recherche un raccordement entre elles. Plusieurs accès sont raccordés au parcours lorsque la géométrie le permet.
 
+Le passage de retour conserve la largeur demandée devant les zones et obstacles proches du mur.
+
 Après un redimensionnement d’accès ou une modification des zones, relancez la disposition. Les tables de service et les pièces fixées restent conservées. Les tables incompatibles ou en excédent sont signalées hors de la salle.
 
-Le parcours proposé est une aide d’organisation. Vérifiez sur place les largeurs, la continuité des passages et les accès nécessaires. Vous pouvez masquer le tracé bleu ; ce choix est aussi respecté dans l’export du plan.
+Le parcours proposé est une aide d’organisation. Vérifiez sur place les largeurs, la continuité des passages et les accès nécessaires. Vous pouvez masquer et réafficher le tracé. Après une modification du plan, le dernier tracé reste consultable en pointillés avec un avertissement de recalcul. Ce repère obsolète ne constitue pas un parcours validé et n’est pas exporté comme tel dans le PDF.
 
 ---
 

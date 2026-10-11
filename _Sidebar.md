@@ -1,4 +1,4 @@
-**Tableo — Guide 1.1.0**
+**Tableo — Guide 1.1.1**
 
 - [Accueil](https://github.com/freakbn777/Tableo/wiki/Home)
 - [Démarrage rapide](https://github.com/freakbn777/Tableo/wiki/Demarrage-rapide)
