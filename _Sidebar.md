@@ -1,5 +1,6 @@
-**Tableo — Guide 1.1.1**
+**Tableo — Guide 1.2.0**
 
+- [Nouveautés 1.2.0](https://github.com/freakbn777/Tableo/wiki/Nouveautes-1.2.0)
 - [Accueil](https://github.com/freakbn777/Tableo/wiki/Home)
 - [Démarrage rapide](https://github.com/freakbn777/Tableo/wiki/Demarrage-rapide)
 - [Installation et mises à jour](https://github.com/freakbn777/Tableo/wiki/Installation-et-mises-a-jour)

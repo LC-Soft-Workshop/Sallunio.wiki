@@ -32,6 +32,10 @@ Les zones et le placement complet sont restaurés par le mode complet ; cocher s
 Annuler/rétablir permet de revenir sur les opérations récentes pendant la préparation. Une sauvegarde exportée sert à conserver une copie indépendante, à transférer des événements ou à les restaurer plus tard. Ces usages sont complémentaires.
 
 Après un import, vérifiez les compteurs, le plan et les attributions avant de continuer.
+## Contenu de la version 1.2.0
+
+La restauration complète conserve les stands et portions de métrage, sièges numérotés, chaises enfant demandées, coordonnées, liste d’attente, icônes et verrous. Images intégrées, annotations et ordre d’affichage sont restaurés même si les fichiers images d’origine ne sont plus présents. Un apport partiel conserve les liens correspondant aux éléments effectivement importés.
+
 
 ---
 

@@ -34,7 +34,7 @@ L’icône soleil/lune en haut à droite permet de basculer entre le mode clair 
 
 ## Android et le travail collaboratif sont-ils disponibles ?
 
-Pas dans la version 1.1.1. Ces évolutions sont envisagées pour une version 2, avec un périmètre et des rôles à définir. Les fonctions en ligne pourraient entraîner une option payante. Le maintien d’une utilisation locale gratuite reste l’objectif, sous réserve des choix futurs.
+Pas dans la version 1.2.0. Ces évolutions sont envisagées pour une version 2, avec un périmètre et des rôles à définir. Les fonctions en ligne pourraient entraîner une option payante. Le maintien d’une utilisation locale gratuite reste l’objectif, sous réserve des choix futurs.
 
 ## Quels retours sont utiles ?
 

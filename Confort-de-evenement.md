@@ -1,6 +1,6 @@
 # Confort de l’événement
 
-Ouvrez **Confort** depuis le plan ou la vue **Événements**. Les valeurs appartiennent à l’événement, et non à la salle. Les contrôles présentent les résultats ; ils ne règlent plus la largeur de passage.
+Ouvrez **Confort** dans les réglages de l’événement. Les valeurs appartiennent à l’événement, et non à la salle. Les contrôles présentent les résultats ; ils ne règlent plus la largeur de passage.
 
 ## Les réglages
 
@@ -36,6 +36,10 @@ Enregistrer conserve les positions et les attributions existantes. Relancez la d
 Dans les propriétés d’une zone libre, activez **Allée principale pour le placement PMR**. Le placement privilégie les places adaptées proches des allées repérées lorsque cette préférence est activée dans le confort. À défaut, le parcours et les passages larges servent d’indications.
 
 Les places individuelles imposées et les attributions verrouillées restent prioritaires. Le résultat doit être vérifié sur place : Tableo ne certifie pas la continuité du cheminement ni l’accessibilité de la salle. Les recommandations du menu donnent accès aux [repères officiels d’accessibilité](https://www.legifrance.gouv.fr/jorf/id/JORFARTI000034485474).
+## Sièges, scène et chaises enfant
+
+Confort contient aussi la largeur par personne sur un banc, les écarts entre sièges et rangées, la distance devant la scène et le dégagement supplémentaire des blocs inclinés. Les angles se règlent dans Disposer mobilier. Les dimensions proposées pour les nouveaux modèles de chaises enfant se règlent ici et restent à adapter au mobilier réel.
+
 
 ---
 

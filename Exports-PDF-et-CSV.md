@@ -1,42 +1,40 @@
 # Exports PDF et CSV
 
-## Composer le PDF
+## PDF configurable
 
-Dans le menu **Fichiers**, ouvrez l’export PDF et cochez les documents souhaités :
+Ouvrir **Fichiers → Export PDF**, puis choisir les sections à réunir dans un document :
 
-- Plan de salle/table.
-- Récapitulatif de l’événement et des repas.
-- Fiches de table.
+- Plan de salle.
+- Récapitulatif de l’événement.
+- Fiches de table occupées.
 - Liste d’accueil.
-- Fiche cuisine/service.
+- Fiche cuisine et service, si des repas sont prévus.
+- Liste d’attente.
 
-Les éléments cochés sont réunis dans **un seul PDF**. Vous pouvez sélectionner un seul document ou plusieurs selon le destinataire.
+La liste d’attente peut être la seule section cochée. Une liste vide l’indique explicitement.
 
-## Le plan exporté
+Le plan propose les profils Organisation, Visiteurs et Exposants. L’option **Afficher la légende sur le plan** appartient à cet export. Un plan peut être réparti sur plusieurs feuilles A4, avec repères d’assemblage.
 
-Le plan reprend les couleurs, les marqueurs et les options d’affichage. Une zone invisible n’est pas dessinée dans le PDF. L’affichage du parcours et des noms par place suit les choix d’affichage du plan.
+Les textes, espaces informatifs, formes, flèches et images intégrées sont exportés, dans l’ordre d’affichage sauvegardé. Les repères de besoins spéciaux suivent le plan : carré pour Chaise enfant, hexagone pour mobilité/PMR, triangle pour allergie et ronds pour repas. Les profils destinés au public limitent les détails d’organisation.
 
-Les préférences privées de proximité ne figurent dans aucun PDF destiné aux participants, à l’accueil ou au service.
+## Besoins et accueil
 
-## Fiches A6 sur feuilles A4
+Récapitulatif, liste d’accueil et liste d’attente détaillent les besoins de fauteuil roulant, d’autre mobilité et de chaises enfant, avec quantités. Le PDF d’attente inclut le référent, le nombre de personnes, la demande et les coordonnées renseignées.
 
-Chaque table occupée dispose d’un cadre A6, avec **quatre cadres par feuille A4**, pour permettre la découpe. La fiche indique la table, les groupes ou noms concernés et le nombre de places de chaque groupe attribuées à cette table.
+Les souhaits privés de proximité et leurs justifications ne figurent pas dans les PDF. Choisir le contenu et le destinataire du document avant de le partager.
 
-Les tables vides ne produisent pas de fiche. Un groupe réparti sur plusieurs tables apparaît avec le nombre attribué à chaque table, pas son effectif complet à chaque fois.
+## CSV
 
-## Logo et message
+Choisir **Fichiers → Exporter en CSV**, puis Réservations, Liste d’attente, Attributions ou Totaux des repas lorsque disponibles.
 
-Ouvrez les **propriétés de l’événement** pour définir le logo et/ou le message des fiches. Ils sont réutilisés aux exports suivants, sans vous être redemandés. Chaque événement peut conserver une personnalisation différente.
+La liste d’attente CSV contient uniquement les réservations en attente. Les CSV de réservations incluent contact, e-mail, téléphone, statut et nombre de chaises enfant, en plus des informations de réservation. Les notes privées et souhaits de proximité restent exclus.
 
-## Documents pour les équipes
+Un CSV ne remplace pas une sauvegarde complète : utiliser Exporter projet pour conserver toutes les propriétés, images et liens.
 
-La liste d’accueil sert à retrouver les groupes et leur attribution. La fiche cuisine/service présente les informations utiles à la préparation et aux repas. Choisissez uniquement les documents nécessaires pour chaque équipe.
+## Sauvegardes
 
-## CSV et sauvegarde
+Les exports de projet conservent les événements choisis avec mobilier, réservations, besoins, coordonnées, images intégrées et réglages. Voir [Sauvegarde et restauration](https://github.com/freakbn777/Tableo/wiki/Sauvegarde-et-restauration).
 
-L’export CSV fournit les données de réservations, d’attributions et de repas pour un tableur. Il ne remplace pas une sauvegarde complète avec le plan et ses paramètres.
-
-Pour conserver ou transférer tout l’événement, utilisez [Exporter projet](https://github.com/freakbn777/Tableo/wiki/Sauvegarde-et-restauration).
 
 ---
 

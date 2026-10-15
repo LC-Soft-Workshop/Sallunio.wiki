@@ -43,6 +43,10 @@ Le passage de retour conserve la largeur demandée devant les zones et obstacles
 Après un redimensionnement d’accès ou une modification des zones, relancez la disposition. Les tables de service et les pièces fixées restent conservées. Les tables incompatibles ou en excédent sont signalées hors de la salle.
 
 Le parcours proposé est une aide d’organisation. Vérifiez sur place les largeurs, la continuité des passages et les accès nécessaires. Vous pouvez masquer et réafficher le tracé. Après une modification du plan, le dernier tracé reste consultable en pointillés avec un avertissement de recalcul. Ce repère obsolète ne constitue pas un parcours validé et n’est pas exporté comme tel dans le PDF.
+## Mobilier compatible et recalcul
+
+Seules les tables Stand / exposition participent au parcours. Si les tables sont en Places assises, le calcul indique explicitement le changement d’usage nécessaire et conserve le plan. Après une modification, le tracé précédent peut être affiché en pointillés ; recalculer est facultatif et ne modifie pas le plan tant que la disposition n’est pas relancée. La réserve exposants se règle uniquement dans Confort.
+
 
 ---
 

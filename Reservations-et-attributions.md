@@ -1,40 +1,45 @@
-# Réservations et attributions
+# Réservations et assignations
 
-## Saisir les groupes
+## Créer et modifier une réservation
 
-Dans **Réservations**, créez un groupe et renseignez son effectif. Les noms individuels sont facultatifs : vous pouvez préparer des places anonymes ou préciser les personnes.
+Indiquer le référent ou exposant et le **Nombre de personnes**. Contact libre, adresse e-mail et téléphone sont facultatifs et se rapportent à la réservation entière.
 
-Renseignez les repas et les attentions particulières, notamment les allergies et les besoins de mobilité. Les besoins individuels permettent de distinguer une personne du reste de son groupe.
+Le mode de réservation peut être Places assises ou Exposants / stands. L’activité propose un défaut ; un événement peut conserver des usages mixtes. Dans Personnalisé, les possibilités des autres activités restent disponibles.
 
-Les notes d’organisation permettent de garder les informations utiles à la préparation.
+Le menu **Préférences** conserve son nom. Les champs de repas et allergies apparaissent seulement si Prévoir des repas est activé sur l’événement ; les données masquées restent conservées. Les besoins de mobilité et la proximité restent disponibles indépendamment du repas.
 
-## Importer un CSV
+## Chaises enfant et besoins spéciaux
 
-L’import CSV des réservations est accessible depuis la vue **Réservations**. Utilisez le [modèle fictif fourni](https://github.com/freakbn777/Tableo/blob/main/examples/modele-reservations.csv) pour reprendre les colonnes attendues. Vérifiez l’aperçu et les résultats après import.
+Renseigner le nombre de chaises enfant dans les propriétés de la réservation. Le champ indique le stock autorisé encore disponible. Le nombre ne peut dépasser ni le nombre de personnes ni la disponibilité restante, tous modèles de chaises enfant confondus. Une modification ne compte pas la réservation deux fois.
 
-L’import d’un CSV de réservations est différent de la restauration d’une sauvegarde complète de projet.
+Les besoins individuels de mobilité se règlent dans Préférences. Le récapitulatif, l’accueil et la liste d’attente PDF détaillent les fauteuils roulants, autres mobilités et chaises enfant avec leurs quantités. Le plan et son PDF utilisent un carré pour Chaise enfant, distinct des repères de mobilité et des ronds de repas.
 
-## Attribuer les places
+## Places assises, sièges et placement libre
 
-Vous pouvez attribuer les groupes automatiquement ou ajuster les attributions manuellement. Les capacités utilisables, les besoins déclarés et les préférences de proximité servent au placement.
+Attribuer les groupes automatiquement ou ajuster manuellement. Places individuelles imposées et réservations verrouillées sont conservées. Chaises et bancs peuvent être numérotés, réservés ou bloqués directement dans leurs propriétés.
 
-Les attributions verrouillées et les places individuelles imposées sont conservées. Pour réorganiser un groupe verrouillé, modifiez d’abord son verrouillage ou son attribution.
+Le placement libre conserve la liste des personnes et vérifie la capacité sans attribuer automatiquement les places restantes. Les préférences de proximité restent enregistrées.
 
-Après une modification d’effectif, vérifiez le nombre de personnes **attribuées**, pas seulement le nombre de personnes **réservées**. Une réservation plus grande n’a pas nécessairement toutes ses places déjà attribuées.
+## Stands en tables ou mètres linéaires
 
-## Lire le plan
+Choisir tables entières ou mètres linéaires, un modèle éventuel et le partage de table. Les portions sont colorées et nommées sur le plan ; l’outil d’affichage des noms permet de les masquer.
 
-| Couleur | Occupation |
-| --- | --- |
-| Gris | Aucune personne attribuée |
-| Orange pâle | Table partiellement occupée |
-| Vert pâle | Table pleine |
+Une réservation en mètres occupe une suite contiguë, sans franchir une allée ou une portion attribuée à un autre exposant. Les écarts de jonction ne sont pas des mètres livrés.
 
-Les ronds représentent les repas. Les marqueurs de mobilité/PMR et d’allergie utilisent d’autres formes. La légende précise leur signification.
+Par défaut un stand, en tables comme en mètres, utilise un seul modèle de table. Autoriser explicitement la mixité dans les réglages d’attribution de l’événement si elle convient à l’organisation.
 
-L’outil d’affichage des noms par place montre les groupes ou personnes attribués lorsque le zoom est suffisant. Zoomez si les noms ne sont pas visibles. Le nombre de places représentées suit la capacité définie et utilisable de la table.
+## Liste d’attente
 
-Suite : [Proximité et accès PMR](https://github.com/freakbn777/Tableo/wiki/Proximite-et-acces-PMR), [Exports PDF](https://github.com/freakbn777/Tableo/wiki/Exports-PDF-et-CSV).
+Mettre une réservation en attente conserve ses demandes et retire ses assignations. Elle est exclue de l’attribution automatique et ne réserve pas de chaises enfant avant confirmation. La confirmation vérifie à nouveau le stock.
+
+La liste d’attente peut être filtrée et exportée séparément en PDF ou CSV. Les coordonnées restent attachées à la réservation.
+
+## Import, recherche et échanges
+
+L’import CSV propose une correspondance de colonnes et un aperçu ; le modèle fourni utilise des personnes fictives. Une sauvegarde complète de projet est distincte d’un CSV et reste le moyen de restaurer l’ensemble des propriétés.
+
+Recherche par référent, personne ou coordonnées, filtres, détection de noms/contacts similaires et échanges d’assignations facilitent le suivi. Examiner les contrôles après modification d’une demande ou d’un nombre de personnes.
+
 
 ---
 

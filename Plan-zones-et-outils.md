@@ -1,46 +1,51 @@
-# Plan, zones et outils
+# Plan de salle, zones et outils
 
-## Se déplacer dans le plan
+Le plan conserve l’échelle et les dimensions réelles du mobilier. Glisser le fond déplace la vue ; la molette et les commandes de zoom permettent de l’agrandir.
 
-Glissez un objet pour le déplacer. Glissez le fond pour déplacer la vue et utilisez la molette pour zoomer. La barre d’outils à gauche du plan regroupe la sélection, les filtres, le déplacement d’ensembles, la rotation, la mesure, l’édition, l’ajout et le recentrage.
+## Sélection et manipulation
 
-Les coordonnées et les mesures aident à positionner les éléments précisément. Une rotation de 90° change l’orientation, pas les dimensions physiques du mobilier.
+L’icône de Sélection indique le mode actif : multiple, rectangle ou groupée. Ctrl permet d’ajouter ou retirer des objets ou groupes de la sélection. La sélection par rectangle permet de traiter un ensemble.
 
-La sélection est distinguée des conflits : un objet sélectionné ne devient pas rouge simplement parce qu’il est sélectionné. Le rouge signale un problème de placement.
+Un premier clic sélectionne l’objet. Un second clic espacé affiche les ancres de rotation ; un clic supplémentaire revient aux poignées habituelles. Le double-clic rapide ouvre les propriétés. Les poignées restent au-dessus du mobilier.
 
-## Créer un objet
+Maintenir **Maj** pendant un redimensionnement conserve les proportions, même pour un objet incliné. Pendant une rotation, Maj impose des pas de 15°. Les dimensions physiques des modèles ne changent pas lorsque l’on tourne le mobilier.
 
-Vous pouvez ajouter des **zones libres, obstacles, entrées, sorties et portes**. Le libellé proposé suit le type choisi, mais peut être modifié.
+**Suppr** et **Retirer** enlèvent directement les objets sélectionnés, sans confirmation. **Annuler** permet de les restaurer avec leurs assignations. L’inventaire reste conservé et les objets fixés sont protégés.
 
-Pour représenter un bar, une cuisine, une scène ou des toilettes, créez une **zone libre** et donnez-lui le nom voulu. Il n’est pas nécessaire d’avoir une catégorie spécifique pour chaque usage.
+## Ajouter et organiser
 
-## Modifier et redimensionner
+Le menu **Ajouter** rassemble mobilier, emplacements PMR, zones, obstacles, accès et objets décoratifs. Pour le mobilier, choisir un modèle puis la quantité dans la limite autorisée restante. La dernière pièce disponible est ajoutée directement ; un modèle épuisé est grisé.
 
-Double-cliquez sur un objet pour ouvrir ses propriétés. Les zones, entrées, sorties et portes peuvent aussi être redimensionnées avec leurs poignées lorsqu’elles ne sont pas fixées. Les tables gardent les dimensions de leur modèle.
+Les outils complémentaires proposent recherche, alignement, répartition, duplication et renumérotation. Les flèches du clavier permettent un déplacement précis. La duplication respecte le stock.
 
-Les zones et autres éléments de fond sont dessinés sous les tables. Cela ne rend pas leur chevauchement avec une table autorisé : les contrôles restent actifs.
+La renumérotation reste volontaire : examiner l’aperçu et l’avertissement si des étiquettes sont déjà imprimées. Protéger les numéros à conserver ; l’opération est annulable.
 
-## Couleurs et remplissages
+## Affichage et filtres
 
-Les zones disposent d’un choix de couleurs et de remplissages, dont les hachures et un affichage invisible sans contour. Le libellé est facultatif.
+**Filtrer** adapte les catégories au mobilier présent. Les états libre, partiellement attribué, entièrement attribué et disponibilité restante fonctionnent pour les places assises comme pour les stands, y compris les portions de métrage. Sans mobilier, l’outil est désactivé.
 
-Une zone invisible reste sélectionnable dans l’éditeur et continue à réserver son espace. Elle ne figure pas dans le plan PDF. Deux zones peuvent se chevaucher sans produire une alerte entre elles.
+**Affichage** commande le parcours et les noms sur le mobilier. Masquer les noms conserve les numéros et couleurs des stands. La légende du plan reste disponible ; son masquage se choisit séparément dans l’export PDF.
 
-Le simple contact d’une table avec une zone ne crée pas une marge supplémentaire à respecter. Un chevauchement physique reste différent d’un contact de bord.
+L’ordre d’affichage se règle dans les outils ou au clic droit : avancer/reculer d’un niveau, premier/arrière-plan. Il est sauvegardé et repris dans les PDF ; il ne change pas les collisions.
 
-## Proximité, parcours et allée principale
+## Zones et annotations
 
-Une même zone peut porter plusieurs réglages indépendants :
+Les zones libres représentent un bar, une cuisine, une scène, des toilettes ou tout autre lieu. Régler nom, dimensions, couleur, remplissage et participation aux préférences de proximité. Entrées et sorties restent des types distincts utilisés par les parcours.
 
-- **Inclure dans les préférences de proximité** : le lieu devient sélectionnable dans les souhaits des réservations.
-- Les réglages de **parcours** : desservir la zone ou la déclarer traversable pour les visiteurs dans les activités compatibles.
-- **Allée principale pour le placement PMR** : guider le choix des places adaptées proches de cette allée.
+Les **espaces informatifs** n’influencent pas les placements : rectangle, carré, cercle, ovale ou triangle, plein ou contour. Le nom est centré près du bord inférieur et peut être déplacé séparément à l’intérieur ou à l’extérieur.
 
-Activer la proximité d’un bar ne suffit donc pas à le faire desservir dans le parcours des exposants.
+Les **textes** proposent taille, gras, italique, souligné, orientation et rotation. Les **flèches** permettent d’indiquer un élément. Les **images** PNG/JPEG, jusqu’à 10 Mo par fichier, sont intégrées au projet : répéter l’ajout pour en mettre plusieurs. Elles restent disponibles après suppression du fichier source.
 
-## Fixer des éléments et vider la salle
+Annotations et images sont déplaçables, redimensionnables, pivotables, fixables, supprimables et exportées dans le PDF. Elles ne bloquent ni disposition ni parcours.
 
-Fixez les éléments qui doivent garder leur position. **Vider la salle** permet de choisir les catégories à retirer. L’option concernant les éléments verrouillés permet de les conserver ou de les inclure dans la suppression. Vérifiez les cases avant de valider ; l’opération est annulable.
+## Protéger et vider
+
+**Verrouiller le plan** empêche les changements de disposition tout en permettant les réservations et assignations. Le verrou d’événement protège toutes les modifications ; navigation et exports restent accessibles.
+
+**Vider la salle**, dans les outils, ouvre le choix des catégories. Le mobilier placé se sélectionne par modèle ; assignations, zones, textes, images et autres annotations peuvent être retirés séparément. Les modèles et quantités de l’inventaire sont conservés.
+
+Après modification d’un parcours, le dernier tracé peut apparaître en pointillés. Le recalcul est facultatif : conserver le plan actuel reste possible.
+
 
 ---
 

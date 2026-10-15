@@ -1,32 +1,31 @@
-# Disposition automatique des tables
+# Disposition automatique du mobilier
 
-## Préparer le calcul
+**Disposer mobilier**, au-dessus de la légende, ouvre les options adaptées aux pièces et à l’événement. Le calcul affiche son activité et empêche les clics répétés. Annuler permet de restaurer une disposition.
 
-Avant de cliquer sur **Disposer tables**, vérifiez les dimensions de la salle, le mobilier disponible, les zones réservées, les bords de jonction et les valeurs de confort.
+## Tables
 
-Choisissez le départ en haut à gauche, en haut à droite, en bas à gauche, en bas à droite ou depuis le centre. La disposition tient compte des obstacles et des zones qui réservent de l’espace.
+Choisir les réglages de disposition, orientation et point de départ. Les dimensions restent celles du mobilier. La disposition respecte autant que possible l’ordre naturel des numéros lorsque les contraintes de dimensions, jonctions et accessibilité le permettent.
 
-Pendant le calcul, une animation indique que Tableo travaille et empêche de lancer plusieurs calculs simultanés.
+Les modèles de stands sont regroupés selon les contraintes disponibles. Les objets fixés, les accès et les tables de service conservent leur position.
 
-## Appui au mur
+## Sièges devant une scène
 
-Autorisez seulement les murs voulus, ou choisissez **Tous les murs** si cela convient à l’organisation. Un appui autorisé ne supprime pas l’espace nécessaire du côté où les personnes s’assoient.
+Avec chaises, bancs ou emplacements PMR, choisir une zone représentant la scène et l’un des modes :
 
-Sans appui autorisé, les tables doivent conserver la réserve prévue par le confort de l’événement. Modifier ce réglage ne déplace pas immédiatement les pièces : relancez la disposition pour l’appliquer.
+- Rangées droites.
+- Éventail à trois blocs.
+- Arc de cercle partiel.
 
-## Espacement entre tables
+Les angles appartiennent aux options de déploiement. Les distances entre sièges, entre rangées et devant la scène se règlent dans **Confort**. L’éventail oriente les côtés vers la scène et écarte individuellement les sièges incompatibles près des angles.
 
-Une distance entre les bords est mesurée **une seule fois**. Une allée libre est distincte des réserves d’assise. Par exemple, 60 cm derrière chaque rangée et 1,20 m d’allée demandent 2,40 m entre les tables, et non deux fois cette distance.
+## Parcours des exposants
 
-Les tables accolées suivent leurs [écarts de jonction](https://github.com/freakbn777/Tableo/wiki/Mobilier-et-jonctions). Les tables de service à zéro place restent hors du calcul automatique.
+Personnalisé, Marché de Noël et Brocante proposent le parcours en S, ouvert ou fermé. Il utilise uniquement les tables **Stand / exposition** ; un message explicite apparaît si aucun mobilier compatible n’est disponible.
 
-## S’il manque de la place
+Le parcours ouvert accepte des raccourcis. Le parcours fermé recherche un chemin imposé ; l’échec n’est pas remplacé silencieusement par un parcours ouvert. Voir [Parcours des exposants](https://github.com/freakbn777/Tableo/wiki/Parcours-des-exposants).
 
-Tableo n’autorise pas une superposition comme solution de remplissage. Les tables non placées restent visibles hors de la salle, en rouge, avec une indication du problème. Vérifiez les quantités, les réserves de confort et les surfaces occupées.
+Les pièces sans emplacement restent signalées hors salle. Elles peuvent être retirées avec l’outil dédié, sans modifier le stock.
 
-Une table fixée peut limiter le calcul. Le programme préserve les éléments fixés et signale les conflits plutôt que de les déplacer arbitrairement.
-
-Pour une activité avec exposants, voir [Parcours ouvert ou fermé](https://github.com/freakbn777/Tableo/wiki/Parcours-des-exposants).
 
 ---
 

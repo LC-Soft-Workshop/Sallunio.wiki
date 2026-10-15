@@ -31,6 +31,10 @@ Cet exemple dessine une salle en L : 12 m de largeur dans sa partie supérieure 
 Après une modification de géométrie, vérifiez la disposition et les contrôles. Enregistrer une salle ne redispose pas automatiquement toutes les tables.
 
 Suite : [Plan, zones et outils](https://github.com/freakbn777/Tableo/wiki/Plan-zones-et-outils), [Confort](https://github.com/freakbn777/Tableo/wiki/Confort-de-evenement).
+## Organisation de l’événement
+
+Les onglets sont réorganisables par glisser-déposer. Une icône suit l’activité par défaut ou peut être choisie dans les propriétés. Attribution permet de choisir places assises ou stands, tables ou mètres et placement libre ou attribué ; un événement peut mêler les usages. Le verrou d’événement passe en lecture seule.
+
 
 ---
 
