@@ -18,7 +18,7 @@ Les résultats sont des aides de préparation. Ils doivent être confrontés aux
 
 ## Un réglage semble ne rien changer
 
-La plupart des réglages enregistrent une valeur sans réorganiser immédiatement toutes les pièces. Relancez **Disposer tables** pour une nouvelle géométrie ou un nouveau confort, et relancez l’attribution pour de nouvelles préférences de placement.
+La plupart des réglages enregistrent une valeur sans réorganiser immédiatement toutes les pièces. Relancez **Disposer mobilier** pour une nouvelle géométrie ou un nouveau confort, et relancez l’attribution pour de nouvelles préférences de placement.
 
 Pour un écart de jonction sur une table déjà placée, utilisez l’option d’application immédiate décrite dans [Mobilier et jonctions](https://github.com/freakbn777/Tableo/wiki/Mobilier-et-jonctions). Si le déplacement est bloqué, vérifiez les pièces fixées et l’espace disponible.
 

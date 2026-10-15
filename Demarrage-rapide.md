@@ -8,7 +8,7 @@
 4. Placez les accès, les obstacles et les zones utiles : bar, cuisine, scène, allée ou autre espace.
 5. Dans **Mobilier**, définissez les modèles de tables, leurs dimensions, leurs quantités et leurs capacités.
 6. Ouvrez **Confort** et vérifiez les distances adaptées à l’activité.
-7. Cliquez sur **Disposer tables**, ou placez les tables manuellement.
+7. Cliquez sur **Disposer mobilier**, ou placez les tables manuellement.
 8. Dans **Réservations**, saisissez les groupes, leurs effectifs et leurs besoins. Vous pouvez aussi importer un CSV.
 9. Attribuez les groupes aux tables, puis examinez les **Contrôles**.
 10. Exportez les documents souhaités et gardez une sauvegarde du projet.

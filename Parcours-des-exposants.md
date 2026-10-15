@@ -1,6 +1,6 @@
 # Parcours des exposants
 
-Les modes parcours sont disponibles pour **Personnalisé, Marché de Noël et Brocante**, depuis **Disposer tables**.
+Les modes parcours sont disponibles pour **Personnalisé, Marché de Noël et Brocante**, depuis **Disposer mobilier**.
 
 ## Choisir ouvert ou fermé
 
@@ -14,7 +14,7 @@ Un trait bleu ne constitue pas à lui seul une fermeture. Le mode fermé vérifi
 ## Préparer le parcours
 
 1. Placez les entrées, sorties et zones réservées.
-2. Ouvrez **Disposer tables** et choisissez le mode parcours.
+2. Ouvrez **Disposer mobilier** et choisissez le mode parcours.
 3. Réglez l’orientation : automatique, horizontale ou verticale selon les options proposées.
 4. Réglez la réserve pour les exposants dos à dos dans **Confort**. La disposition reprend cette valeur en lecture seule.
 5. Choisissez la fermeture des rangées : table entre les deux rangées ou à l’extérieur, selon les dimensions et la place nécessaire.
