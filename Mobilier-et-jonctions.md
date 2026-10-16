@@ -31,4 +31,4 @@ Ces écarts sont distincts des allées, profondeurs d’assise et réserves expo
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

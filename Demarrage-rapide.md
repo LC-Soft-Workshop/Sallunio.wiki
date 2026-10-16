@@ -23,8 +23,8 @@ Sur chaque table, le compteur indique son occupation. Les couleurs permettent de
 
 Pour comparer deux organisations, dupliquez l’événement depuis la vue **Événements**, puis travaillez sur la copie. Les commandes d’annulation et de rétablissement permettent de revenir sur les opérations récentes. Une sauvegarde exportée fournit une copie indépendante.
 
-Suite : [Événements et salles](https://github.com/freakbn777/Tableo/wiki/Evenements-et-salles), [Réservations et attributions](https://github.com/freakbn777/Tableo/wiki/Reservations-et-attributions).
+Suite : [Événements et salles](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Evenements-et-salles), [Réservations et attributions](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Reservations-et-attributions).
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

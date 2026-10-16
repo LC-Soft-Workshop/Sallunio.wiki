@@ -1,3 +1,3 @@
 # Accueil
 
-[Ouvrir le guide de Tableo](https://github.com/freakbn777/Tableo/wiki/Home).
+[Ouvrir le guide de Sallunio](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Home).

@@ -49,4 +49,4 @@ Après modification d’un parcours, le dernier tracé peut apparaître en point
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

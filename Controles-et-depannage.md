@@ -20,7 +20,7 @@ Les résultats sont des aides de préparation. Ils doivent être confrontés aux
 
 La plupart des réglages enregistrent une valeur sans réorganiser immédiatement toutes les pièces. Relancez **Disposer mobilier** pour une nouvelle géométrie ou un nouveau confort, et relancez l’attribution pour de nouvelles préférences de placement.
 
-Pour un écart de jonction sur une table déjà placée, utilisez l’option d’application immédiate décrite dans [Mobilier et jonctions](https://github.com/freakbn777/Tableo/wiki/Mobilier-et-jonctions). Si le déplacement est bloqué, vérifiez les pièces fixées et l’espace disponible.
+Pour un écart de jonction sur une table déjà placée, utilisez l’option d’application immédiate décrite dans [Mobilier et jonctions](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Mobilier-et-jonctions). Si le déplacement est bloqué, vérifiez les pièces fixées et l’espace disponible.
 
 ## Des noms ne sont pas visibles
 
@@ -32,8 +32,8 @@ C’est un choix de remplissage. Elle reste sélectionnable et réservée dans l
 
 ## Signaler un problème reproductible
 
-Précisez la version, le type d’événement, les options choisies, le résultat attendu et les étapes pour reproduire le problème. Utilisez un petit exemple fictif dans les [issues GitHub](https://github.com/freakbn777/Tableo/issues), plutôt qu’une sauvegarde contenant des réservations réelles.
+Précisez la version, le type d’événement, les options choisies, le résultat attendu et les étapes pour reproduire le problème. Utilisez un petit exemple fictif dans les [issues GitHub](https://github.com/LC-Soft-Workshop/Sallunio/issues), plutôt qu’une sauvegarde contenant des réservations réelles.
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

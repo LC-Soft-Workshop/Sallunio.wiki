@@ -50,4 +50,4 @@ Seules les tables Stand / exposition participent au parcours. Si les tables sont
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

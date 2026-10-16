@@ -36,8 +36,8 @@ Un accès doit aussi être inclus dans les préférences de proximité pour appa
 
 Les préférences de proximité et leurs vérifications restent dans les réservations. Elles ne sont pas affichées dans les PDF destinés à l’accueil, aux invités ou au service. Le logiciel n’imprime pas qu’un groupe souhaite être loin d’un autre groupe ou d’un lieu.
 
-Ces réglages de proximité sont distincts de la desserte des zones dans le [parcours des exposants](https://github.com/freakbn777/Tableo/wiki/Parcours-des-exposants).
+Ces réglages de proximité sont distincts de la desserte des zones dans le [parcours des exposants](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Parcours-des-exposants).
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

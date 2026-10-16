@@ -39,4 +39,4 @@ La restauration complète conserve les stands et portions de métrage, sièges n
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

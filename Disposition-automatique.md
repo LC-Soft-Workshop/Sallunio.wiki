@@ -22,11 +22,11 @@ Les angles appartiennent aux options de déploiement. Les distances entre siège
 
 Personnalisé, Marché de Noël et Brocante proposent le parcours en S, ouvert ou fermé. Il utilise uniquement les tables **Stand / exposition** ; un message explicite apparaît si aucun mobilier compatible n’est disponible.
 
-Le parcours ouvert accepte des raccourcis. Le parcours fermé recherche un chemin imposé ; l’échec n’est pas remplacé silencieusement par un parcours ouvert. Voir [Parcours des exposants](https://github.com/freakbn777/Tableo/wiki/Parcours-des-exposants).
+Le parcours ouvert accepte des raccourcis. Le parcours fermé recherche un chemin imposé ; l’échec n’est pas remplacé silencieusement par un parcours ouvert. Voir [Parcours des exposants](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Parcours-des-exposants).
 
 Les pièces sans emplacement restent signalées hors salle. Elles peuvent être retirées avec l’outil dédié, sans modifier le stock.
 
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

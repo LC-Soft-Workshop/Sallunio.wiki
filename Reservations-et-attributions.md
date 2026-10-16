@@ -43,4 +43,4 @@ Recherche par référent, personne ou coordonnées, filtres, détection de noms/
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

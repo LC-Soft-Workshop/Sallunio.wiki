@@ -6,7 +6,7 @@ Non pour préparer les événements et utiliser les fonctions locales. Une conne
 
 ## Une mise à jour efface-t-elle les événements ?
 
-Les données sont conservées séparément du dossier du programme. Le ZIP ne contient pas votre base personnelle. Gardez néanmoins une sauvegarde exportée pour disposer d’une copie indépendante. Voir [Installation](https://github.com/freakbn777/Tableo/wiki/Installation-et-mises-a-jour).
+Les données sont conservées séparément du dossier du programme. Le ZIP ne contient pas votre base personnelle. Gardez néanmoins une sauvegarde exportée pour disposer d’une copie indépendante. Voir [Installation](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Installation-et-mises-a-jour).
 
 ## Pourquoi six places déclarées ne donnent-elles pas toujours six places utilisables ?
 
@@ -40,8 +40,8 @@ Pas dans la version 1.2.0. Ces évolutions sont envisagées pour une version 2, 
 
 Les organisateurs peuvent expliquer ce qui leur plaît, les tâches trop longues, les informations manquantes et les documents à améliorer. Décrivez votre type d’événement et un exemple concret de besoin.
 
-Pour un problème, indiquez les étapes de reproduction et la version. Pour une idée, expliquez le résultat souhaité et son usage. Vous pouvez utiliser les [issues du projet](https://github.com/freakbn777/Tableo/issues).
+Pour un problème, indiquez les étapes de reproduction et la version. Pour une idée, expliquez le résultat souhaité et son usage. Vous pouvez utiliser les [issues du projet](https://github.com/LC-Soft-Workshop/Sallunio/issues).
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

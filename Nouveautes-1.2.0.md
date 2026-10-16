@@ -13,9 +13,9 @@ Cette version étend Tableo aux stands et aux sièges autonomes et améliore les
 - Onglets réorganisables et icônes personnalisables pour les événements.
 - PDF configurables avec légende facultative, profils de plan, assemblage A4, liste d’attente et besoins spéciaux ; export CSV d’attente.
 
-[Changelog complet](https://github.com/freakbn777/Tableo/blob/main/CHANGELOG.md) · [Télécharger](https://github.com/freakbn777/Tableo/releases/latest/download/Tableo-Windows.zip)
+[Changelog complet](https://github.com/LC-Soft-Workshop/Sallunio/blob/main/CHANGELOG.md) · [Télécharger](https://github.com/LC-Soft-Workshop/Sallunio/releases/latest/download/Tableo-Windows.zip)
 
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

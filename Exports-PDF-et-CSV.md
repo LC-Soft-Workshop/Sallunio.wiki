@@ -33,9 +33,9 @@ Un CSV ne remplace pas une sauvegarde complète : utiliser Exporter projet pour 
 
 ## Sauvegardes
 
-Les exports de projet conservent les événements choisis avec mobilier, réservations, besoins, coordonnées, images intégrées et réglages. Voir [Sauvegarde et restauration](https://github.com/freakbn777/Tableo/wiki/Sauvegarde-et-restauration).
+Les exports de projet conservent les événements choisis avec mobilier, réservations, besoins, coordonnées, images intégrées et réglages. Voir [Sauvegarde et restauration](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Sauvegarde-et-restauration).
 
 
 ---
 
-[Retour à l’accueil du wiki](https://github.com/freakbn777/Tableo/wiki/)
+[Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)
