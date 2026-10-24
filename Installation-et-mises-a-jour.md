@@ -2,6 +2,10 @@
 
 ## Installer
 
+[Microsoft Store — installation signée et mises à jour selon les réglages de la machine](https://apps.microsoft.com/detail/9PNHKMRHHJML). Les fonctionnalités sont les mêmes que dans le ZIP GitHub. Une nouvelle version Store devient disponible après certification et publication par Microsoft.
+
+### Version portable GitHub
+
 1. Téléchargez [le ZIP de la dernière version](https://github.com/LC-Soft-Workshop/Sallunio/releases/latest/download/Sallunio-Windows.zip).
 2. Décompressez entièrement le ZIP dans un dossier dédié.
 3. Lancez **sallunio.exe**. Gardez les autres fichiers et dossiers du paquet avec l’exécutable.

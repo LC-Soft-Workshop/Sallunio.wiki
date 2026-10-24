@@ -1,6 +1,6 @@
 # Bienvenue dans le wiki de Sallunio
 
-**Sallunio permet de préparer un événement : organiser la salle, placer le mobilier, gérer les réservations et produire les documents pour l’accueil et le service.** Cette documentation décrit la version **1.2.2**, en français, pour Windows.
+**Sallunio permet de préparer un événement : organiser la salle, placer le mobilier, gérer les réservations et produire les documents pour l’accueil et le service.** Cette documentation décrit la version **1.2.3**, en français, pour Windows.
 
 L’application fonctionne localement, sans compte. Les événements sont enregistrés sur votre ordinateur.
 
@@ -11,6 +11,8 @@ L’application fonctionne localement, sans compte. Les événements sont enregi
 La version 1.2.2 adopte le nouveau nom Sallunio, sa nouvelle icône et l’éditeur LC Software Workshop. Les événements et sauvegardes existants restent compatibles ; le dossier de données historique Tableo est conservé. La disponibilité Store dépend de la certification Microsoft.
 
 ## Nouveautés
+
+[Version 1.2.3 : tables en oblique, miroir et trois blocs](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Nouveautes-1.2.3).
 
 [Découvrir Sallunio 1.2.0](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Nouveautes-1.2.0) : stands en tables ou mètres, sièges autonomes, annotations, liste d’attente, chaises enfant et nouveaux outils.
 

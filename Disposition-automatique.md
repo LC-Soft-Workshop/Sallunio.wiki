@@ -8,6 +8,22 @@ Choisir les réglages de disposition, orientation et point de départ. Les dimen
 
 Les modèles de stands sont regroupés selon les contraintes disponibles. Les objets fixés, les accès et les tables de service conservent leur position.
 
+## Tables en oblique
+
+Dans **Disposer mobilier**, choisir **Tables en oblique**, puis l’une des trois dispositions :
+
+- **Éventail à trois blocs** : centre droit et côtés inclinés en sens opposés.
+- **Deux blocs en miroir** : deux ensembles avec des inclinaisons opposées.
+- **Inclinaison uniforme** : toutes les tables suivent la même inclinaison.
+
+L’angle proposé est **45°**, réglable de **0 à 75°**. Choisir éventuellement une **zone de référence** (une scène, par exemple), puis le côté à aménager : haut, bas, gauche ou droite. Sans zone, le calcul se base sur la salle.
+
+Les dimensions des tables rectangulaires ou carrées restent celles du mobilier. Les tables fixées et de service sont conservées. Les angles se règlent dans Disposer mobilier ; les distances restent dans **Confort**. Les stands utilisent les distances de circulation et d’exposants, sans réserve d’assise de repas ajoutée à chaque table. Les accolements autorisés et les écarts personnalisés sont respectés.
+
+Un appui autorisé ne permet pas de coller une face utilisée au mur : les côtés nécessaires aux assises, aux exposants et aux visiteurs gardent leur dégagement. Les contours réels après rotation sont contrôlés. Si un appui oblique bloque une place d’assise, la capacité utilisable est ajustée et signalée, sans changer la capacité déclarée du modèle.
+
+Les tables trop longues ou impossibles à intégrer sont détaillées avant application : **Annuler** conserve le plan précédent ; **Continuer** garde le mobilier non placé hors du plan, en rouge. Les réservations restent conservées ; revoir leurs assignations après une redisposition.
+
 ## Sièges devant une scène
 
 Avec chaises, bancs ou emplacements PMR, choisir une zone représentant la scène et l’un des modes :
