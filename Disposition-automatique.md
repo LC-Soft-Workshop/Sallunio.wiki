@@ -43,6 +43,14 @@ Le parcours ouvert accepte des raccourcis. Le parcours fermé recherche un chemi
 Les pièces sans emplacement restent signalées hors salle. Elles peuvent être retirées avec l’outil dédié, sans modifier le stock.
 
 
+## Périmètre et allées — version 1.3.0
+
+Le formulaire distingue **où**, **quel mobilier** et **quelle disposition**. Le périmètre est toujours visible ; les modèles se choisissent dans la section repliable. [Guide des zones aménageables](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Zones-amenageables).
+
+Les sièges proposent **Nombre d’allées intérieures : 0 à 10**, en rangées droites, éventail ou arc. Zéro supprime les séparations intérieures imposées, sans supprimer les dégagements entre rangées. Les largeurs se règlent dans Confort. Les réglages sont propres à chaque zone.
+
+Après le calcul, **Détails** dans le message de résultat donne le bilan du plan, le mobilier hors salle, les dimensions et les raisons disponibles, avec accès à Confort. Aucun recalcul n’est lancé automatiquement.
+
 ---
 
 [Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

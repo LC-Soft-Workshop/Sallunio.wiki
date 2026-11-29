@@ -29,6 +29,10 @@ Indiquer les mètres : **0,60 = 60 cm**. Choisir le premier bord, le second ou l
 Ces écarts sont distincts des allées, profondeurs d’assise et réserves exposants. Les dimensions du mobilier restent celles déclarées dans l’inventaire.
 
 
+## Autre mobilier — version 1.3.0
+
+Choisir **Autre mobilier** pour créer des grilles sur pied, portants ou équipements libres. Chaque modèle a ses dimensions, sa quantité et sa limite autorisée. Il ne porte ni places ni réservations. Son inclusion dans la disposition est facultative et explicite ; les modèles non sélectionnés restent en place.
+
 ---
 
 [Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

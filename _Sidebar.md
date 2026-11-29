@@ -1,5 +1,7 @@
-**Sallunio — Guide 1.2.3**
+**Sallunio — Guide 1.3.0**
 
+- [Nouveautés 1.3.0](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Nouveautes-1.3.0)
+- [Zones aménageables](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Zones-amenageables)
 - [Nouveautés 1.2.3](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Nouveautes-1.2.3)
 - [Nouveautés 1.2.0](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Nouveautes-1.2.0)
 - [Accueil](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Home)

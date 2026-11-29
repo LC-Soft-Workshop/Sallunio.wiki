@@ -37,6 +37,14 @@ Après un import, vérifiez les compteurs, le plan et les attributions avant de 
 La restauration complète conserve les stands et portions de métrage, sièges numérotés, chaises enfant demandées, coordonnées, liste d’attente, icônes et verrous. Images intégrées, annotations et ordre d’affichage sont restaurés même si les fichiers images d’origine ne sont plus présents. Un apport partiel conserve les liens correspondant aux éléments effectivement importés.
 
 
+## Copies de secours — version 1.3.0
+
+**Fichiers → Récupérer une version précédente** affiche les copies locales. La récupération crée un événement séparé et conserve les événements actuels. Jusqu’à cinq copies par événement, cinquante au total, sont conservées avant modification, au plus une toutes les quinze minutes ; une dernière copie est gardée avant suppression. Ce menu permet également de supprimer ces copies définitivement.
+
+Ces copies sont sur le même disque : exportez aussi une sauvegarde sur un autre support. Une erreur d’enregistrement laisse une alerte avec **Réessayer** et **Sauvegarder une copie**. La fermeture normale attend les écritures ; un événement illisible est conservé sans bloquer les autres.
+
+La lecture d’un import est annulable avant toute écriture. Le mobilier d’un plan verrouillé ne peut pas être modifié par un import partiel ; les réservations restent importables. Les images et dimensions invalides sont rejetées.
+
 ---
 
 [Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

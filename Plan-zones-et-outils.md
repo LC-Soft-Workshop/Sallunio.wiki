@@ -47,6 +47,14 @@ Annotations et images sont déplaçables, redimensionnables, pivotables, fixable
 Après modification d’un parcours, le dernier tracé peut apparaître en pointillés. Le recalcul est facultatif : conserver le plan actuel reste possible.
 
 
+## Navigation du plan — version 1.3.0
+
+Le clic gauche sélectionne et déplace les objets. La sélection par rectangle est activée par défaut et fonctionne aussi sur le mobilier hors salle. Les modes rectangle, multiple et groupé permettent tous de déplacer la sélection.
+
+Le bouton central maintenu ou **Espace + glisser** déplace la vue. Le bouton main active un mode déplacement permanent. La touche peut être changée dans les réglages de navigation ; Ctrl, Alt et Maj ont déjà d’autres usages, signalés dans le formulaire.
+
+Les compteurs sont repliables et le bouton **Plan agrandi** réduit les panneaux. L’outil actif est indiqué près du plan. Le double-clic ouvre les propriétés ; un clic droit sur une zone aménageable propose son aménagement.
+
 ---
 
 [Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)
