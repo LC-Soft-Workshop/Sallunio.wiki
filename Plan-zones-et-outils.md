@@ -55,6 +55,12 @@ Le bouton central maintenu ou **Espace + glisser** déplace la vue. Le bouton ma
 
 Les compteurs sont repliables et le bouton **Plan agrandi** réduit les panneaux. L’outil actif est indiqué près du plan. Le double-clic ouvre les propriétés ; un clic droit sur une zone aménageable propose son aménagement.
 
+## Sélection et messages — 1.3.1
+
+Un clic dans le vide désélectionne les objets. Ajouter une zone, une image ou du mobilier remplace l’ancienne sélection par le nouvel objet. En cas de superposition, le clic et le glissement ciblent l’élément situé au-dessus selon l’ordre des calques. Ctrl + clic et le rectangle permettent toujours de sélectionner explicitement plusieurs objets pour les déplacer ensemble.
+
+Un résultat de disposition disparaît après six secondes et peut être fermé avec sa croix. Le bouton **Détails** conserve l’accès au bilan pendant son affichage.
+
 ---
 
 [Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

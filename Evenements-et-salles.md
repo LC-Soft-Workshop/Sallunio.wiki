@@ -36,6 +36,12 @@ Suite : [Plan, zones et outils](https://github.com/LC-Soft-Workshop/Sallunio/wik
 Les onglets sont réorganisables par glisser-déposer. Une icône suit l’activité par défaut ou peut être choisie dans les propriétés. Attribution permet de choisir places assises ou stands, tables ou mètres et placement libre ou attribué ; un événement peut mêler les usages. Le verrou d’événement passe en lecture seule.
 
 
+## Supprimer le dernier événement
+
+Les événements peuvent être supprimés un par un jusqu’au dernier, après confirmation. L’application affiche alors **Aucun événement** avec les actions de création, d’import et de récupération ; elle reste vide au redémarrage.
+
+Un événement verrouillé ne peut pas être supprimé. Sa fiche propose **Déverrouiller pour modifier ou supprimer**. Il n’existe pas de suppression globale en un clic.
+
 ---
 
 [Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

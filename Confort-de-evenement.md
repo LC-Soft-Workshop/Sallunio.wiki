@@ -41,6 +41,12 @@ Les places individuelles imposées et les attributions verrouillées restent pri
 Confort contient aussi la largeur par personne sur un banc, les écarts entre sièges et rangées, la distance devant la scène et le dégagement supplémentaire des blocs inclinés. Les angles se règlent dans Disposer mobilier. Les dimensions proposées pour les nouveaux modèles de chaises enfant se règlent ici et restent à adapter au mobilier réel.
 
 
+## Dégagements et PMR — 1.3.1
+
+La largeur ordinaire des allées reste utilisée pour la disposition générale. Ajouter une personne PMR dans une réservation ne remplace plus cette valeur pour toutes les tables. Les dégagements PMR restent locaux aux emplacements adaptés définis sur le plan. La préférence pour les allées principales guide l’attribution des personnes ; elle ne redimensionne pas automatiquement les zones dessinées.
+
+Les assises et passages sont également préservés près des zones excluantes, obstacles et accès. Les bords où l’accolement est autorisé peuvent toucher ces éléments, sans jamais les traverser. Les autres côtés conservent leurs dégagements.
+
 ---
 
 [Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

@@ -41,6 +41,12 @@ L’import CSV propose une correspondance de colonnes et un aperçu ; le modèle
 Recherche par référent, personne ou coordonnées, filtres, détection de noms/contacts similaires et échanges d’assignations facilitent le suivi. Examiner les contrôles après modification d’une demande ou d’un nombre de personnes.
 
 
+## Groupes et emplacements PMR — 1.3.1
+
+L’attribution cherche à limiter le morcellement d’un groupe et utilise des tables voisines autant que possible. Les préférences entre groupes servent ensuite à les rapprocher ou les éloigner, sous réserve de la capacité et des choix imposés.
+
+Pour choisir précisément une place PMR à table, sélectionner la table puis définir ses **Places adaptées**. Le numéro choisi est prioritaire pour la personne concernée et le repère est visible sur le plan et ses exports. Un **Emplacement PMR** autonome peut aussi être ajouté au plan : les autres membres du groupe sont placés à proximité, selon les places disponibles. Sans emplacement défini, une assise existante près d’une extrémité dégagée, sur un côté avec assises, est privilégiée. Les places imposées et attributions verrouillées sont conservées.
+
 ---
 
 [Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

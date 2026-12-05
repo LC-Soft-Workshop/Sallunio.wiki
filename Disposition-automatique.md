@@ -51,6 +51,10 @@ Les sièges proposent **Nombre d’allées intérieures : 0 à 10**, en rangées
 
 Après le calcul, **Détails** dans le message de résultat donne le bilan du plan, le mobilier hors salle, les dimensions et les raisons disponibles, avec accès à Confort. Aucun recalcul n’est lancé automatiquement.
 
+## Remplissage depuis un coin — 1.3.1
+
+Le côté de départ reste prioritaire pendant le remplissage selon l’orientation des rangées, y compris au-dessus et au-dessous d’une allée centrale. Les appuis et jonctions ne doivent pas faire sauter une place libre plus proche de ce côté. Les quatre coins et le départ au centre restent disponibles. Les dimensions, accolements et dégagements peuvent limiter les places réellement utilisables.
+
 ---
 
 [Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)

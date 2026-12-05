@@ -34,6 +34,14 @@ C’est un choix de remplissage. Elle reste sélectionnable et réservée dans l
 
 Précisez la version, le type d’événement, les options choisies, le résultat attendu et les étapes pour reproduire le problème. Utilisez un petit exemple fictif dans les [issues GitHub](https://github.com/LC-Soft-Workshop/Sallunio/issues), plutôt qu’une sauvegarde contenant des réservations réelles.
 
+## Ignorer une remarque — 1.3.1
+
+Le bouton **Ignorer** est réservé aux superpositions d’objets sans mobilier qui ne correspondent pas à un obstacle bloquant un accès. Ce choix n’enlève et ne déplace aucun objet. Il est enregistré dans l’événement et dans sa sauvegarde complète.
+
+Les remarques écartées restent consultables sous **Remarques ignorées**, avec **Rétablir**. Si la géométrie des objets change, la remarque réapparaît pour une nouvelle vérification.
+
+Les chevauchements de mobilier, les dégagements de confort insuffisants et les obstacles bloquant un accès restent **rouges et non ignorables**. Le libellé « boîtes englobantes » ne suffit donc pas à rendre une erreur ignorable.
+
 ---
 
 [Retour à l’accueil du wiki](https://github.com/LC-Soft-Workshop/Sallunio/wiki/)
