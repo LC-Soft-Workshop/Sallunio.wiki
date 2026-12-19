@@ -7,6 +7,14 @@
 - **Variantes et vue 3D**. Conservez plusieurs plans pour un événement, puis inspectez les rangées, les assises et les accès en trois dimensions.
 
 
+## Exemple rapide pour un loto de 24 personnes
+
+1. Dans **Événement**, choisissez **Loto** et indiquez 24 personnes. Sélectionnez votre salle et reprenez son stock.
+2. Dans **Mes salles**, douze tables de six places indiquent 72 places théoriques. Les passages et les obstacles peuvent réduire cette capacité.
+3. Dans **Aménager la salle**, choisissez **Atteindre un objectif**. Pour quatre tables de six, limitez les ajouts à l’objectif. Si vous avez défini une scène, vérifiez l’orientation proposée et le passage devant elle.
+4. Cliquez sur **Calculer la proposition**. Si des tables restent hors salle, vérifiez les distances et les accolements autorisés. Comparez les essais et examinez les contrôles avant d’appliquer.
+5. Dans **Variantes**, enregistrez le plan retenu avant d’en essayer un autre. Utilisez **Vue 3D** pour examiner les accès. Revenez en 2D pour modifier le plan.
+
 ## Avancer dans la création
 
 Choisissez le type d’événement pour voir le nombre d’étapes. Sur un petit écran, faites défiler le contenu de la fenêtre pour voir les derniers choix. Le bouton **Suivant** reste au même endroit. À la fin du questionnaire, **Définir la salle** ouvre les réglages de la salle.
@@ -224,17 +232,6 @@ Avec un objectif chiffré, le calcul cherche à réduire les places excédentair
 **Voir le résultat** montre le plan et le bilan de chaque espace. **Annuler** permet de revoir les réglages. **Appliquer** valide l’ensemble en une opération annulable. La capacité affichée reste une estimation à vérifier sur place.
 
 
-
-## Choix retenus avec l’utilisateur
-
-- Questions courtes, réparties en étapes, avec icônes et explications.
-- Un seul type d’événement : Personnalisé, Marché de Noël, Brocante, Loto, Soirée, Repas ou Concert / spectacle.
-- Le mode Personnalisé demande les besoins à aménager : tables, sièges devant une scène et/ou stands. Toutes les fonctions restent disponibles.
-- Informations indispensables et préférences courantes visibles ; réglages moins fréquents dans des sections repliées.
-- Proposition fondée sur l’objectif et le stock autorisé ; le plan reste modifiable.
-- Zones aménageables proposées si plusieurs usages le justifient, sans les imposer.
-- Commandes essentielles dans la barre du plan, commandes secondaires dans « Autres outils ».
-- Le guide affiche la progression et propose la prochaine étape. On peut le masquer et le réactiver depuis « Me guider ».
 
 ## Créer un événement
 
