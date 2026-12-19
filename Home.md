@@ -1,6 +1,6 @@
 # Bienvenue dans le wiki de Sallunio
 
-**Sallunio permet de préparer un événement : organiser la salle, placer le mobilier, gérer les réservations et produire les documents pour l’accueil et le service.** Cette documentation décrit la version **1.3.1**, en français, pour Windows.
+**Sallunio permet de préparer un événement : organiser la salle, placer le mobilier, gérer les réservations et produire les documents pour l’accueil et le service.** Cette documentation décrit la version **1.4.0**, en français, pour Windows.
 
 L’application fonctionne localement, sans compte. Les événements sont enregistrés sur votre ordinateur.
 
@@ -12,6 +12,7 @@ La version 1.2.2 adopte le nouveau nom Sallunio, sa nouvelle icône et l’édit
 
 ## Nouveautés
 
+[Nouveautés 1.4.0 et guide pratique](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Nouveautes-1.4.0)
 [Version 1.3.1 : confort PMR, attribution, sélection et contrôles](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Nouveautes-1.3.1).
 
 [Version 1.3.0 : zones aménageables, choix des allées et fiabilité](https://github.com/LC-Soft-Workshop/Sallunio/wiki/Nouveautes-1.3.0).
